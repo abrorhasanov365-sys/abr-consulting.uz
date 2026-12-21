@@ -1,0 +1,61 @@
+# Taqdirlangan xodimlar (2026 yil yakunlari). Ro'yxat tartibi saytdagi tartib. photo — assets/img/awards/ papkasidagi rasm, photo_big — kattasi.
+- name: "Фахриёр Миразимов"
+  award: "Открытие года"
+  text: "Недавно пришёл в команду и быстро проявил себя."
+  photo: /assets/img/awards/01-faxriyor-mirazimov.jpg
+  photo_big: /assets/img/awards/01-faxriyor-mirazimov-katta.jpg
+- name: "Шохжахон Атакелдиев"
+  award: "Лидер будущего"
+  text: "Независимо от должности умеет вести команду за собой."
+  photo: /assets/img/awards/02-shoxjaxon-atakeldiyev.jpg
+  photo_big: /assets/img/awards/02-shoxjaxon-atakeldiyev-katta.jpg
+- name: "Сабохат Мухамедова"
+  award: "Генератор настроения"
+  text: "Создаёт в команде тёплую атмосферу и хорошее настроение."
+  photo: /assets/img/awards/03-sabohat-muxamedova.jpg
+  photo_big: /assets/img/awards/03-sabohat-muxamedova-katta.jpg
+- name: "Саид Аллакулов"
+  award: "Сотрудник-новатор"
+  text: "Предлагает идеи, которые делают работу быстрее, проще и качественнее."
+  photo: /assets/img/awards/04-said-allaqulov.jpg
+  photo_big: /assets/img/awards/04-said-allaqulov-katta.jpg
+- name: "Самандар Туробов"
+  award: "Лучший профессиональный рост"
+  text: "За год больше всех повысил знания и квалификацию."
+  photo: /assets/img/awards/05-samandar-turobov.jpg
+  photo_big: /assets/img/awards/05-samandar-turobov-katta.jpg
+- name: "Сардор Пирматов"
+  award: "Эксперт года"
+  text: "Опора команды в сложных налоговых и учётных вопросах."
+  photo: /assets/img/awards/06-sardor-pirmatov.jpg
+  photo_big: /assets/img/awards/06-sardor-pirmatov-katta.jpg
+- name: "Азамат Назаров"
+  award: "Самый надёжный сотрудник"
+  text: "Выполняет любое поручение вовремя и качественно."
+  photo: /assets/img/awards/07-azamat-nazarov.jpg
+  photo_big: /assets/img/awards/07-azamat-nazarov-katta.jpg
+- name: "Жахонгир Хусанов"
+  award: "Лучший наставник"
+  text: "Больше всех помог новым коллегам освоиться и вырасти."
+  photo: /assets/img/awards/08-jaxongir-husanov.jpg
+  photo_big: /assets/img/awards/08-jaxongir-husanov-katta.jpg
+- name: "Абдурасул Мирзохамдамов"
+  award: "Лучший бухгалтер года"
+  text: "Вёл бухгалтерский учёт наиболее чисто, точно и без ошибок."
+  photo: /assets/img/awards/09-abdurasul-mirzohamdamov.jpg
+  photo_big: /assets/img/awards/09-abdurasul-mirzohamdamov-katta.jpg
+- name: "Асқарбек Акбаралиев"
+  award: "Выбор клиентов"
+  text: "Сотрудник, которого клиенты благодарили чаще всех."
+  photo: /assets/img/awards/10-asqarbek-akbaraliyev.jpg
+  photo_big: /assets/img/awards/10-asqarbek-akbaraliyev-katta.jpg
+- name: "Умиджон Кобилов"
+  award: "Выбор коллег"
+  text: "Выбран голосованием коллег."
+  photo: /assets/img/awards/11-umidjon-qobilov.jpg
+  photo_big: /assets/img/awards/11-umidjon-qobilov-katta.jpg
+- name: "Алихон Джалалов"
+  award: "Лучший сотрудник года"
+  text: "Главный приз: лучшие результаты, ответственность и командный дух за год."
+  photo: /assets/img/awards/12-alixon-djalalov.jpg
+  photo_big: /assets/img/awards/12-alixon-djalalov-katta.jpg

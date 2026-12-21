@@ -1,0 +1,61 @@
+# Taqdirlangan xodimlar (2026 yil yakunlari). Ro'yxat tartibi saytdagi tartib. photo — assets/img/awards/ papkasidagi rasm, photo_big — kattasi.
+- name: "Faxriyor Mirazimov"
+  award: "Yil kashfiyoti"
+  text: "Jamoaga yaqinda qo'shilib, qisqa vaqtda o'zini ko'rsatgan xodim."
+  photo: /assets/img/awards/01-faxriyor-mirazimov.jpg
+  photo_big: /assets/img/awards/01-faxriyor-mirazimov-katta.jpg
+- name: "Shoxjaxon Atakeldiyev"
+  award: "Kelajak lideri"
+  text: "Lavozimidan qat'i nazar, jamoani ortidan ergashtira oladigan xodim."
+  photo: /assets/img/awards/02-shoxjaxon-atakeldiyev.jpg
+  photo_big: /assets/img/awards/02-shoxjaxon-atakeldiyev-katta.jpg
+- name: "Sabohat Muxamedova"
+  award: "Kayfiyat generatori"
+  text: "Jamoada iliq muhit va yaxshi kayfiyat yaratadigan xodim."
+  photo: /assets/img/awards/03-sabohat-muxamedova.jpg
+  photo_big: /assets/img/awards/03-sabohat-muxamedova-katta.jpg
+- name: "Said Allaqulov"
+  award: "Innovatsion xodim"
+  text: "Ishimizni tezroq, osonroq va sifatliroq qiladigan g'oyalar muallifi."
+  photo: /assets/img/awards/04-said-allaqulov.jpg
+  photo_big: /assets/img/awards/04-said-allaqulov-katta.jpg
+- name: "Samandar Turobov"
+  award: "Eng yaxshi professional o'sish"
+  text: "Yil davomida bilim va malakasini eng ko'p oshirgan xodim."
+  photo: /assets/img/awards/05-samandar-turobov.jpg
+  photo_big: /assets/img/awards/05-samandar-turobov-katta.jpg
+- name: "Sardor Pirmatov"
+  award: "Yil eksperti"
+  text: "Murakkab soliq va hisob masalalarida jamoaga tayanch bo'lgan xodim."
+  photo: /assets/img/awards/06-sardor-pirmatov.jpg
+  photo_big: /assets/img/awards/06-sardor-pirmatov-katta.jpg
+- name: "Azamat Nazarov"
+  award: "Eng ishonchli xodim"
+  text: "Har qanday topshiriqni o'z vaqtida va sifatli bajaradigan xodim."
+  photo: /assets/img/awards/07-azamat-nazarov.jpg
+  photo_big: /assets/img/awards/07-azamat-nazarov-katta.jpg
+- name: "Jaxongir Husanov"
+  award: "Eng yaxshi ustoz"
+  text: "Yangi hamkasblarini o'rgatgan va o'sishiga eng ko'p hissa qo'shgan xodim."
+  photo: /assets/img/awards/08-jaxongir-husanov.jpg
+  photo_big: /assets/img/awards/08-jaxongir-husanov-katta.jpg
+- name: "Abdurasul Mirzohamdamov"
+  award: "Yilning eng yaxshi buxgalteri"
+  text: "Buxgalteriya hisobini eng toza, aniq va xatosiz yuritgan xodim."
+  photo: /assets/img/awards/09-abdurasul-mirzohamdamov.jpg
+  photo_big: /assets/img/awards/09-abdurasul-mirzohamdamov-katta.jpg
+- name: "Asqarbek Akbaraliyev"
+  award: "Mijozlar tanlovi"
+  text: "Mijozlarimiz eng ko'p minnatdorlik bildirgan xodim."
+  photo: /assets/img/awards/10-asqarbek-akbaraliyev.jpg
+  photo_big: /assets/img/awards/10-asqarbek-akbaraliyev-katta.jpg
+- name: "Umidjon Qobilov"
+  award: "Xodimlar tanlovi"
+  text: "Hamkasblarining ovozi bilan tanlangan xodim."
+  photo: /assets/img/awards/11-umidjon-qobilov.jpg
+  photo_big: /assets/img/awards/11-umidjon-qobilov-katta.jpg
+- name: "Alixon Djalalov"
+  award: "Yilning eng yaxshi xodimi"
+  text: "Bosh sovrin: yil davomida natija, mas'uliyat va jamoaviy ruh bo'yicha eng yuqori ko'rsatkich."
+  photo: /assets/img/awards/12-alixon-djalalov.jpg
+  photo_big: /assets/img/awards/12-alixon-djalalov-katta.jpg

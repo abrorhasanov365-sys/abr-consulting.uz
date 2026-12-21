@@ -1,0 +1,14 @@
+{%- assign aw_lang = page.lang | default: "uz" -%}
+{%- assign aw = site.data[aw_lang].awards -%}
+<div class="awards">
+  {%- for a in aw %}
+  <a class="award{% if forloop.last %} award-main{% endif %}" href="{{ a.photo_big | default: a.photo | relative_url }}" target="_blank" rel="noopener">
+    <img src="{{ a.photo | relative_url }}" alt="{{ a.name }}: {{ a.award }}" loading="lazy" width="720" height="960">
+    <span class="award-body">
+      <span class="award-nom">{{ forloop.index }}. {{ a.award }}</span>
+      <b>{{ a.name }}</b>
+      <span class="award-text">{{ a.text }}</span>
+    </span>
+  </a>
+  {%- endfor %}
+</div>
